@@ -1,0 +1,107 @@
+/* Container chính */
+.post-list-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Card từng bài viết */
+.post-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.5s ease forwards;
+  opacity: 0;
+}
+
+.post-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Tiêu đề bài viết */
+.post-card h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.post-card h2 a {
+  text-decoration: none;
+  background: linear-gradient(90deg, #2563eb, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 0.3s ease;
+}
+
+.post-card h2 a:hover {
+  opacity: 0.8;
+}
+
+/* Nội dung rút gọn */
+.post-excerpt {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* Ảnh bài viết */
+.post-image {
+  width: 100%;
+  height: auto;        /* để chiều cao tự động */
+  object-fit: contain; /* đảm bảo hiển thị đủ ảnh, không bị cắt */
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.post-card:hover .post-image {
+  transform: scale(1.03);
+}
+/* Thông tin meta */
+.post-meta {
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Khi không có bài viết */
+.no-posts {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #6b7280;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Loading + Error */
+.loading-message,
+.error-message {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 3rem;
+  color: #4f46e5;
+}
+
+/* Hiệu ứng xuất hiện */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,102 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf_viewer.min.css');
+
+:root {
+    font-family: 'Inter', sans-serif;
+}
+
+
+.pdf-card {
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 55rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+.info-text {
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.error-text {
+    color: #ef4444;
+}
+
+.file-input-container {
+    margin-bottom: 2rem;
+}
+
+.custom-file-input {
+    display: none;
+}
+
+.file-input-label {
+    background-color: #3b82f6;
+    color: white;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: transform 200ms, background-color 200ms;
+    display: inline-block;
+}
+
+.file-input-label:hover {
+    transform: scale(1.05);
+    background-color: #2563eb;
+}
+
+.pdf-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#pdf-canvas {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.pagination-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.page-button {
+    background-color: #e5e7eb;
+    color: #374151;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    transition: background-color 200ms;
+    cursor: pointer;
+    border: none;
+}
+
+.page-button:hover:not(:disabled) {
+    background-color: #d1d5db;
+}
+
+.page-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#loading-message, #error-message {
+    margin-top: 1rem;
+}

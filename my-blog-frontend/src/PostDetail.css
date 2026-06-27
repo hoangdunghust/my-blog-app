@@ -1,0 +1,103 @@
+/* Container chính */
+.post-detail-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  line-height: 1.7;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Tiêu đề */
+.post-detail-container h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #2563eb, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Meta (tác giả, ngày đăng) */
+.post-meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+/* Nội dung bài viết */
+.post-content p {
+  font-size: 1.05rem;
+  color: #374151;
+  margin-bottom: 1.2rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.post-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  margin: 1rem 0;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+/* Khu vực admin (chỉnh sửa, xóa) */
+.admin-actions {
+  margin: 1.5rem 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.edit-button,
+.delete-button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.edit-button {
+  background: #2563eb;
+  color: #fff;
+}
+
+.edit-button:hover {
+  background: #1d4ed8;
+}
+
+.delete-button {
+  background: #ef4444;
+  color: #fff;
+}
+
+.delete-button:hover {
+  background: #dc2626;
+}
+
+/* Loading + Error */
+.loading-message,
+.error-message {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 1.2rem;
+  color: #4f46e5;
+}
+
+/* Hiệu ứng */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
